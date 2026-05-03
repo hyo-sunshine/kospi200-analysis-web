@@ -1,0 +1,32 @@
+# Data (local-only — never commit)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Streamlit / OS
+.DS_Store
+.streamlit/secrets.toml
+
+# Playwright artifacts (verification screenshots)
+.playwright-mcp/
+*.png
+
+# Editor / Claude local state
+.claude/
+.idea/
+.vscode/
+
+# Dev-only docs (not needed at runtime)
+CLAUDE.md
+
+# Misc
+*.log
+*.tmp
+*.bak
+*.zip
